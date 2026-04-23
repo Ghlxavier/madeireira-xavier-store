@@ -47,3 +47,15 @@ a {
     color-scheme: dark;
   }
 }
+
+/* Estilos globais para loja */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.product-card {
+  /* Exemplo CSS Module */
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+}
