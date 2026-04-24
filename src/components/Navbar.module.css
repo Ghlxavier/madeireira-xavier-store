@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #f5f5dc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 10px rgba(139, 69, 19, 0.1);
+  font-family: 'Inter', sans-serif;
+  gap: 1rem;
+}
+
+.logo {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #8b4513;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.logo:hover {
+  color: #a0522d;
+}
+
+.menu {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #8b4513;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.menu li a:hover {
+  color: #a0522d;
+}
+
+.searchContainer {
+  position: relative;
+  flex: 1;
+  max-width: 250px;
+  margin: 0 1rem;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 1px 5px rgba(139, 69, 19, 0.08);
+  transition: box-shadow 0.2s ease;
+}
+
+.searchBox:focus-within {
+  box-shadow: 0 2px 8px rgba(139, 69, 19, 0.15);
+}
+
+.searchBox input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 0.5rem 0;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #8b4513;
+}
+
+.searchBox input::placeholder {
+  color: #a0522d;
+  opacity: 0.7;
+}
+
+.searchIcon {
+  color: #a0522d;
+  margin: 0 0.5rem 0 0;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.searchDropdown {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(139, 69, 19, 0.15);
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+.searchDropdown li a {
+  display: block;
+  padding: 0.75rem 1.25rem;
+  color: #8b4513;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease;
+}
+
+.searchDropdown li a:hover {
+  background-color: #d2b48c;
+}
+
+.cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+  color: #8b4513;
+  transition: color 0.2s ease;
+  margin-left: auto;
+}
+
+.cart:hover {
+  color: #a0522d;
+}
+
+.cartIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.badge {
+  position: absolute;
+  top: -0.75rem;
+  right: -0.75rem;
+  background-color: #a0522d;
+  color: white;
+  border-radius: 50%;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 1.3rem;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(139, 69, 19, 0.2);
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  flex-shrink: 0;
+  width: auto;
+  height: auto;
+}
+
+.hamburger svg {
+  width: 24px;
+  height: 24px;
+  stroke: #8b4513;
+  stroke-width: 2;
+}
+
+.mobileOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: none;
+  z-index: 40;
+}
+
+.mobileOverlay.active {
+  display: block;
+}
+
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 80%;
+  max-width: 300px;
+  height: 100vh;
+  background-color: #f5f5dc;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  z-index: 50;
+  box-shadow: -4px 0 12px rgba(139, 69, 19, 0.15);
+  overflow-y: auto;
+  list-style: none;
+  margin: 0;
+  padding-top: 5rem;
+}
+
+.mobileMenu li a {
+  display: block;
+  color: #8b4513;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #d2b48c;
+  transition: color 0.2s ease;
+}
+
+.mobileMenu li a:hover {
+  color: #a0522d;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .navbar {
+    padding: 1rem 3rem;
+    gap: 2rem;
+  }
+
+  .logo {
+    font-size: 1.75rem;
+  }
+
+  .menu {
+    display: flex;
+    gap: 3rem;
+    margin: 0;
+  }
+
+  .menu li {
+    list-style: none;
+  }
+
+  .searchContainer {
+    flex: none;
+    max-width: none;
+    margin: 0;
+    margin-left: auto;
+  }
+
+  .searchBox {
+    padding: 0.75rem 1.25rem;
+  }
+
+  .cart {
+    margin-left: 1.5rem;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .mobileOverlay {
+    display: none !important;
+  }
+
+  .mobileMenu {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navbar {
+    padding: 1rem 4rem;
+  }
+
+  .menu {
+    gap: 4rem;
+  }
+
+  .menu li a {
+    font-size: 1.05rem;
+  }
+}

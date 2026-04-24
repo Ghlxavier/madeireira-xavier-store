@@ -1,0 +1,99 @@
+.catalogo-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 2rem;
+  background-color: #f5f5dc; /* bege claro */
+  border: 1px solid #d2b48c;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(139, 69, 19, 0.1);
+}
+
+.catalogo-filters label {
+  display: block;
+  font-weight: 600;
+  color: #654321; /* marrom escuro */
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.catalogo-filters input,
+.catalogo-filters select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d2b48c; /* bege médio */
+  border-radius: 6px;
+  background-color: #faf0e6; /* bege muito claro */
+  color: #654321;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.catalogo-filters input:focus,
+.catalogo-filters select:focus {
+  outline: none;
+  border-color: #8b4513; /* marrom */
+  box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.2);
+}
+
+.catalogo-filters select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23654321' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.75rem center;
+  background-repeat: no-repeat;
+  background-size: 1.2em;
+  padding-right: 2.5rem;
+}
+
+.catalogo-filters .search-input {
+  background-color: #faf0e6;
+}
+
+.catalogo-filters .search-input::placeholder {
+  color: #a9a9a9; /* cinza claro */
+  opacity: 1;
+}
+
+.catalogo-filters .reset-btn {
+  background-color: #d2b48c; /* bege médio */
+  color: #654321;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  justify-self: start;
+}
+
+.catalogo-filters .reset-btn:hover {
+  background-color: #b8860b; /* marrom dourado */
+  transform: translateY(-1px);
+}
+
+.catalogo-filters .reset-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsivo */
+@media (min-width: 768px) {
+  .catalogo-filters {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .catalogo-filters {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .catalogo-filters {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

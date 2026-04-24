@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+.section {
+  background-color: #f5f5dc;
+  padding: 4rem 1.5rem;
+  border-top: 1px solid #e8dcc8;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #3e2723;
+  text-align: center;
+  margin: 0 0 0.5rem 0;
+}
+
+.subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  color: #5d4037;
+  text-align: center;
+  margin: 0 0 3rem 0;
+  font-weight: 400;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid #8d6e63;
+  text-align: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 8px rgba(62, 39, 35, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(62, 39, 35, 0.12);
+  border-left-color: #5d4037;
+}
+
+.iconContainer {
+  margin-bottom: 1.5rem;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  width: 60px;
+  height: 60px;
+  background-color: #f5f5dc;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.card:hover .icon {
+  background-color: #e8dcc8;
+  transform: scale(1.1);
+}
+
+.cardTitle {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #3e2723;
+  margin: 0 0 0.75rem 0;
+}
+
+.cardDescription {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #5d4037;
+  margin: 0;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .section {
+    padding: 5rem 2rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .card {
+    padding: 2.5rem 2rem;
+  }
+
+  .cardTitle {
+    font-size: 1.2rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .section {
+    padding: 6rem 3rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+
+  .card {
+    padding: 2.5rem;
+  }
+
+  .cardTitle {
+    font-size: 1.3rem;
+  }
+
+  .icon {
+    font-size: 2.8rem;
+    width: 70px;
+    height: 70px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .section {
+    padding: 6rem 4rem;
+  }
+
+  .grid {
+    gap: 3rem;
+  }
+}

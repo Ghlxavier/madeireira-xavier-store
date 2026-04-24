@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500&display=swap');
+
+.main {
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #3e2723 0%, #5d4037 100%);
+  color: #f5f5dc;
+  padding: 6rem 1.5rem;
+  text-align: center;
+}
+
+.title {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  color: #f5f5dc;
+}
+
+.subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 0;
+  opacity: 0.95;
+}
+
+/* Sections */
+.section {
+  padding: 5rem 1.5rem;
+  border-bottom: 1px solid #e8dcc8;
+}
+
+.section:nth-child(even) {
+  background-color: #f5f5dc;
+}
+
+.sectionTitle {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #3e2723;
+  text-align: center;
+  margin: 0 0 3rem 0;
+}
+
+/* Quem Somos */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem;
+  color: #5d4037;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Valores */
+.values {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.valueCard {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid #8d6e63;
+  box-shadow: 0 2px 8px rgba(62, 39, 35, 0.08);
+  transition: all 0.3s ease;
+}
+
+.valueCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(62, 39, 35, 0.12);
+}
+
+.valueIcon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.valueCard h3 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #3e2723;
+  margin: 0 0 0.75rem 0;
+}
+
+.valueCard p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #5d4037;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding: 2rem 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background-color: #8d6e63;
+  display: none;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border-left: 4px solid #8d6e63;
+}
+
+.timelineYear {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #8d6e63;
+}
+
+.timelineContent h3 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #3e2723;
+  margin: 0 0 0.5rem 0;
+}
+
+.timelineContent p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #5d4037;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.stat {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.statNumber {
+  font-family: 'Sora', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #3e2723;
+  display: block;
+}
+
+.statLabel {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #5d4037;
+  display: block;
+}
+
+/* Team */
+.teamContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.teamContent p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem;
+  color: #5d4037;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Advantages */
+.advantages {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.advantageItem {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #8d6e63;
+  box-shadow: 0 2px 8px rgba(62, 39, 35, 0.08);
+}
+
+.advantageItem h3 {
+  font-family: 'Sora', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #3e2723;
+  margin: 0 0 0.5rem 0;
+}
+
+.advantageItem p {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: #5d4037;
+  margin: 0;
+}
+
+/* CTA Section */
+.ctaSection {
+  background-color: #3e2723;
+  color: #f5f5dc;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.ctaTitle {
+  font-family: 'Sora', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+}
+
+.ctaSubtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  margin: 0 0 2rem 0;
+  opacity: 0.95;
+}
+
+.ctaButton {
+  display: inline-block;
+  background-color: #8d6e63;
+  color: #f5f5dc;
+  padding: 1rem 3rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(141, 110, 99, 0.25);
+}
+
+.ctaButton:hover {
+  background-color: #a1887f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(141, 110, 99, 0.35);
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .section {
+    padding: 6rem 2rem;
+  }
+
+  .container {
+    padding: 0 2rem;
+  }
+
+  .values {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .timeline::before {
+    display: block;
+  }
+
+  .timelineItem {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .advantages {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ctaSection {
+    padding: 5rem 2rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .hero {
+    padding: 8rem 3rem;
+  }
+
+  .section {
+    padding: 7rem 3rem;
+  }
+
+  .container {
+    padding: 0 3rem;
+  }
+
+  .valueCard {
+    padding: 2.5rem;
+  }
+
+  .advantages {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .ctaSection {
+    padding: 6rem 3rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero {
+    padding: 8rem 4rem;
+  }
+
+  .section {
+    padding: 8rem 4rem;
+  }
+
+  .container {
+    padding: 0 4rem;
+  }
+
+  .ctaSection {
+    padding: 6rem 4rem;
+  }
+}

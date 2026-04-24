@@ -1,0 +1,18 @@
+.link {
+  text-decoration: none;
+  color: var(--color-text-primary);
+  padding: 10px 15px;
+  display: block;
+  transition: color var(--transition-fast);
+  border-radius: var(--radius-md);
+}
+
+.link:hover {
+  color: var(--color-accent);
+  background-color: var(--color-accent-light);
+}
+
+.active {
+  background-color: var(--color-accent);
+  color: white;
+}
